@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Andrea Cristofori Planetario",
+  "description": "A vintage-style astronomical star chart with a technical CRT aesthetic and Gemini AI-powered stellar insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
